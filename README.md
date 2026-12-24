@@ -1,24 +1,20 @@
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+There!+👋🏻;This+is+Malek+Khelil....;Nice+to+meet+you!&center=true&size=30&color=FFFFFF">
-  </a>
-</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mkh-dev&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/stars/mkh-dev?style=for-the-badge&label=Stars" alt="GitHub Stars" />
-  <img src="https://img.shields.io/github/followers/mkh-dev?style=for-the-badge&label=Followers" alt="GitHub Followers" />
-  <img src="https://img.shields.io/badge/Joined%20GitHub-2022-blueviolet?style=for-the-badge" alt="Joined GitHub" />
-</p>
+<a href="https://www.linkedin.com/in/malek-khelil/">
+  <img src="assets/header.svg" width="100%" alt="Malek Khelil, MSc AI student at ECE Paris. Builds AI agents, deep learning and computer vision models." />
+</a>
 
-## ✨ About Me
-- I'm a Software Engineer Student at the Private Higher School of Engineering and Technology.<br>
-- I'm currently pursuing a degree in Computer Science Engineering.<br>
-- I am an avid learner with a great passion for technology.<br>
-- I love to explore new domains and build innovative solutions to existing problems.
+<br />
 
+<a href="https://github.com/mkh-dev"><img src="https://komarev.com/ghpvc/?username=mkh-dev&label=profile%20views&color=2563eb&style=flat-square" alt="Profile views" /></a>
+<a href="https://github.com/mkh-dev?tab=followers"><img src="https://img.shields.io/github/followers/mkh-dev?label=follow&logo=github&style=flat-square&color=2563eb" alt="Follow mkh-dev on GitHub" /></a>
+<img src="https://img.shields.io/badge/joined%20GitHub-August%202022-2563eb?logo=github&style=flat-square" alt="Joined GitHub in August 2022" />
+<a href="https://www.linkedin.com/in/malek-khelil/"><img src="https://img.shields.io/badge/LinkedIn-malek--khelil-0A66C2?logo=linkedin&logoColor=white&style=flat-square" alt="LinkedIn" /></a>
 
-## 📩 Contact
-Feel free to connect with me!
+<br /><br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malek-khelil/) 
+<img src="assets/about.svg" width="100%" alt="About me: Malek, MSc student in Artificial Intelligence at ECE Paris. I build AI agents, deep learning and computer vision models, and the apps around them." />
+
+<img src="assets/tools.svg" width="100%" alt="Tools my agent can call: PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, Pandas, NumPy, LangChain, RAG, LLM APIs, Streamlit, OCR, CNNs, classification, SQL, PostgreSQL, Power BI, Git, React, TypeScript, Spring Boot, Docker, Azure" />
+
+</div>
