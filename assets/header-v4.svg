@@ -4,8 +4,8 @@
 @keyframes pl{0%{stroke-dashoffset:14;opacity:1}55%{opacity:1}70%,100%{stroke-dashoffset:-600;opacity:0}}
 .nd{animation:nd 3.6s ease-in-out infinite}
 @keyframes nd{0%,100%{fill:#141414}12%{fill:#5A5A5A}24%{fill:#141414}}
-.role{opacity:0;animation:role 14s infinite}
-@keyframes role{0%{opacity:0;transform:translateY(8px)}3%,22%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-6px)}}
+.role{opacity:0;animation:role 28s infinite}
+@keyframes role{0%{opacity:0;transform:translateY(8px)}1.5%,11%{opacity:1;transform:none}12.5%,100%{opacity:0;transform:translateY(-6px)}}
 .spin{animation:spin 6s steps(30) infinite}
 @keyframes spin{to{transform:translateX(-6600px)}}
 .spark{fill:#FFFFFF;opacity:0;animation:spark 4s ease-out infinite}
@@ -39,9 +39,9 @@
 <text class="r" x="72" y="92" font-size="20" style="fill:#FFFFFF">hi, i'm</text>
 <text class="s" x="70" y="150" font-size="64" letter-spacing="-1.5">malek khelil</text>
 <rect x="72" y="168" width="500" height="40" fill="#0A0A0A"/>
-<g class="role" style="animation-delay:0.0s"><text class="r" x="72" y="196" font-size="26">building ai agents that use tools</text></g><g class="role" style="animation-delay:3.5s"><text class="r" x="72" y="196" font-size="26">training deep neural networks</text></g><g class="role" style="animation-delay:7.0s"><text class="r" x="72" y="196" font-size="26">teaching machines to see</text></g><g class="role" style="animation-delay:10.5s"><text class="r" x="72" y="196" font-size="26">turning models into products</text></g>
+<g class="role" style="animation-delay:0.0s"><text class="r" x="72" y="196" font-size="26">building ai agents that use tools</text></g><g class="role" style="animation-delay:3.5s"><text class="r" x="72" y="196" font-size="26">orchestrating multi-llm workflows</text></g><g class="role" style="animation-delay:7.0s"><text class="r" x="72" y="196" font-size="26">training deep neural networks</text></g><g class="role" style="animation-delay:10.5s"><text class="r" x="72" y="196" font-size="26">teaching machines to see</text></g><g class="role" style="animation-delay:14.0s"><text class="r" x="72" y="196" font-size="26">shipping mlops pipelines on azure</text></g><g class="role" style="animation-delay:17.5s"><text class="r" x="72" y="196" font-size="26">turning raw data into decisions</text></g><g class="role" style="animation-delay:21.0s"><text class="r" x="72" y="196" font-size="26">designing explainable, fair models</text></g><g class="role" style="animation-delay:24.5s"><text class="r" x="72" y="196" font-size="26">turning models into products</text></g>
 <rect class="cur" x="72" y="206" width="22" height="3" fill="#FFFFFF"/>
-<rect x="72" y="238" width="296" height="38" rx="19" fill="#141414" stroke="#262626" stroke-width="2"/>
+<rect x="72" y="238" width="258" height="38" rx="19" fill="#141414" stroke="#262626" stroke-width="2"/>
 <circle class="dot" cx="94" cy="257" r="6" fill="#FFFFFF"/>
 <text class="s" x="110" y="263" font-size="16">msc ai student · ece paris</text>
 </svg>
