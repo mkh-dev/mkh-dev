@@ -1,13 +1,13 @@
 <div align="center">
 
 <a href="https://www.linkedin.com/in/malek-khelil/">
-  <img src="assets/header-v4.svg" width="100%" alt="Malek Khelil, MSc AI student at ECE Paris. A 3D brain turning and feeding a neural network." />
+  <img src="assets/header-zen.svg" width="100%" alt="Slow clouds drifting over a still night sea. End-to-end AI engineering: I build AI systems that automate workflows and improve decisions. Discovery, PoC, prototype, MVP, production." />
 </a>
 
-<img src="assets/about-v5.svg" width="100%" alt="About me: Malek, MSc student in Artificial Intelligence at ECE Paris, software engineer with a bachelor's in business intelligence. I build deep learning and computer vision models, gen AI and multi-LLM agents, MLOps pipelines and cloud on Azure, DevOps and CI/CD, data pipelines and BI dashboards, and full-stack software." />
+<img src="assets/about-zen.svg" width="100%" alt="About. I turn business needs into AI applications that run in production: machine learning, computer vision, LLM agents and RAG, integrated into existing tools, with MLOps in the cloud. Software architecture engineer with a background in business intelligence, finishing an MSc in AI at ECE Paris. I speak both code and business." />
 
-<img src="assets/agents-v3.svg" width="100%" alt="How I build AI agents: a planner agent delegates to research, vision, data and code agents with their tools; an evaluator checks the result and retries if needed. All agents run on memory, tool calling, guardrails, observability and evaluation." />
+<img src="assets/tools-zen.svg" width="100%" alt="Stack, as slowly drifting lanes. Generative AI: AI agents, multi-LLM orchestration, RAG, LLM evaluation, LLM-as-judge, prompt engineering, LangChain, Ollama, Mistral, Qwen, Gemini API, Hugging Face Transformers, Streamlit. Machine learning: PyTorch, TensorFlow, Keras, scikit-learn, LightGBM, SHAP, OpenCV, CNN and ResNet, OCR with Tesseract and EasyOCR, reinforcement learning, causal ML and uplift, probabilistic ML with PyMC, NLP with spaCy and NLTK. MLOps and cloud: Microsoft Azure, Azure Functions, Azure Container Apps, Cosmos DB, Docker, Kubernetes, GitHub Actions, GitLab CI/CD, Jenkins, MLOps, FastAPI, Prometheus, Grafana, SonarQube, Linux. Software: Python, Java, TypeScript, JavaScript, SQL, Spring Boot, React, Node.js, Angular, Symfony, Android, microservices, PyTest, JUnit. Data and BI: Power BI, DAX, Talend, pandas, Apache Spark, PostgreSQL, MongoDB, MySQL, SQL Server, Oracle, Neo4j, Tableau. Automation: Selenium, BeautifulSoup, web scraping. Also: IBM Watson, C, PHP, .NET, R, PL/SQL, SQLite, Hadoop, data mining, Express.js, Django, Flask, Laravel, Livewire, HTML and CSS, Nagios, Nexus, Mockito, ESLint, Postman, Git." />
 
-<img src="assets/tools-v5.svg" width="100%" alt="Tools my agent can call. AI and ML: Python, PyTorch, TensorFlow, scikit-learn, deep learning, computer vision, OCR, NLP. Gen AI and agents: LangChain, multi-LLM, RAG, AI agents, LLM-as-judge. Cloud, DevOps and MLOps: Azure, Docker, Jenkins, CI/CD, MLOps, Git, Linux. Software engineering: Java, Spring Boot, Angular, React, TypeScript, Node.js, Express, Flask, PHP and Laravel, Symfony, .NET. Data and BI: SQL, PostgreSQL, MongoDB, Pandas, Power BI, Talend, ETL, data visualization." />
+<img src="assets/closing-zen.svg" width="100%" alt="One thing at a time, done well." />
 
 </div>
