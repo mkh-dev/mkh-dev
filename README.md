@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://www.linkedin.com/in/malek-khelil/">
-  <img src="assets/header-zen.svg" width="100%" alt="Slow clouds drifting over a still night sea. End-to-end AI engineering: I build AI systems that automate workflows and improve decisions. Discovery, PoC, prototype, MVP, production." />
+  <img src="assets/header-zen.svg" width="100%" alt="Slow clouds drifting over a still night sea. End-to-end AI engineering: I build AI systems that automate workflows and improve decisions." />
 </a>
 
 <img src="assets/about-zen.svg" width="100%" alt="About. I turn business needs into AI applications that run in production: machine learning, computer vision, LLM agents and RAG, integrated into existing tools, with MLOps in the cloud. Software architecture engineer with a background in business intelligence, finishing an MSc in AI at ECE Paris. I speak both code and business." />
